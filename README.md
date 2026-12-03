@@ -6,11 +6,11 @@ I'm a curious, high-agency builder in New York, working at the intersection of A
 
 Currently building **Wave**, an AI agent that helps people turn a first meeting into a lasting connection.
 
-In 2023, I came to the U.S. on my own, with one goal: to grow into a global professional who bridges cultures and disciplines. Today I speak Mandarin, English and Russian, and I feel at home with people from any background.
+I grew up on stage, playing the guzheng, the Chinese zither (Level 10, the highest amateur grade). In 2023, I came to the U.S. on my own with one goal: to stand on a stage here, in a new language, and present something I built myself.
 
-The turning point came while I was hosting a pitch competition. Watching founders present their products with so much pride, I told myself: one day, I'll have my own. One month later, I was on that stage pitching my own AI agent.
+So I kept stepping up. I joined Advanced Public Speakers, a Toastmasters club, and became Events Lead for the NYU Alumni Club in New Jersey, bringing people from different backgrounds together. One day, hosting a pitch competition, I watched founders present their products with so much pride. That moment changed me: I wanted to be the one building, too. One month later, I was on that stage pitching my own AI agent.
 
-Outside work, I play the guzheng, the Chinese zither (Level 10, the highest amateur grade), train at the gym, speak with Advanced Public Speakers, a Toastmasters club, and bring people together as Events Lead for the NYU Alumni Club in New Jersey.
+Today I speak Mandarin, English and Russian, I train at the gym, and I'm still writing down the people I meet. That habit is how Wave began.
 
 ## Selected work
 
