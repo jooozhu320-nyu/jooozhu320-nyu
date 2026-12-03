@@ -2,11 +2,15 @@
 
 # Hi, I'm Jo Zhu
 
-I'm a curious, high-agency builder from China, now in New York. I speak Mandarin, English and Russian, I love the stage, and I turn everyday moments into products.
+I'm a curious, high-agency builder in New York, working at the intersection of AI and finance.
 
-I write down the people I meet, with a few key words from our conversation. That habit became **Wave**, an AI agent that helps people turn a first meeting into a lasting connection, and **Memora Lens**, smart glasses that help you pick up right where you left off.
+Currently building **Wave**, an AI agent that helps people turn a first meeting into a lasting connection.
 
-I sharpen my speaking with Advanced Public Speakers, a Toastmasters club, and bring people together as Events Lead for the NYU Alumni Club in New Jersey. When our tech needed a moment mid-pitch at a hackathon, I stepped in and turned it into a live demo.
+I grew up in Jiangsu, China, a province known for its schools. In college, I was selected for China's national exchange program for outstanding undergraduates and studied in Russia on a government scholarship. Living inside another culture taught me to understand differences, not just notice them. So I came to the U.S. on my own, with one goal: to grow into someone who works across cultures and disciplines. Today I speak Mandarin, English and Russian, and I feel at home with people from any background.
+
+The turning point came while I was hosting a pitch competition. Watching founders present their products with so much pride, I told myself: one day, I'll have my own. One month later, I was on that stage pitching my own AI agent.
+
+Outside work, I play the guzheng (Level 10, the highest amateur grade), train at the gym, speak with Advanced Public Speakers, a Toastmasters club, and bring people together as Events Lead for the NYU Alumni Club in New Jersey.
 
 ## Selected work
 
