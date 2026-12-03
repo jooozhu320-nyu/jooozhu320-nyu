@@ -6,11 +6,11 @@ I'm a curious, high-agency builder in New York, working at the intersection of A
 
 Currently building **Wave**, an AI agent that helps people turn a first meeting into a lasting connection.
 
-I grew up in Jiangsu, China, a province known for its schools. In college, I was selected for China's national exchange program for outstanding undergraduates and studied in Russia on a government scholarship. Living inside another culture taught me to understand differences, not just notice them. So I came to the U.S. on my own, with one goal: to grow into someone who works across cultures and disciplines. Today I speak Mandarin, English and Russian, and I feel at home with people from any background.
+In 2023, I came to the U.S. on my own, with one goal: to grow into a global professional who bridges cultures and disciplines. Today I speak Mandarin, English and Russian, and I feel at home with people from any background.
 
 The turning point came while I was hosting a pitch competition. Watching founders present their products with so much pride, I told myself: one day, I'll have my own. One month later, I was on that stage pitching my own AI agent.
 
-Outside work, I play the guzheng (Level 10, the highest amateur grade), train at the gym, speak with Advanced Public Speakers, a Toastmasters club, and bring people together as Events Lead for the NYU Alumni Club in New Jersey.
+Outside work, I play the guzheng, the Chinese zither (Level 10, the highest amateur grade), train at the gym, speak with Advanced Public Speakers, a Toastmasters club, and bring people together as Events Lead for the NYU Alumni Club in New Jersey.
 
 ## Selected work
 
