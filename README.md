@@ -8,7 +8,7 @@ Currently building **Wave**, an AI agent that helps people turn a first meeting 
 
 I grew up on stage, playing the guzheng, the Chinese zither (Level 10, the highest amateur grade). In 2023, I came to the U.S. on my own with one goal: to stand on a stage here, in a new language, and present something I built myself.
 
-So I kept stepping up. I joined Advanced Public Speakers, a Toastmasters club, and became Events Lead for the NYU Alumni Club in New Jersey, bringing people from different backgrounds together. One day, hosting a pitch competition, I watched founders present their products with so much pride. That moment changed me: I wanted to be the one building, too. One month later, I was on that stage pitching my own AI agent.
+So I kept stepping up. I looked for every chance to speak, and became Events Lead for the NYU Alumni Club in New Jersey, hosting events that bring people from different backgrounds together. One day, hosting a pitch competition, I watched founders present their products with so much pride. That moment changed me: I wanted to be the one building, too. One month later, I was on that stage pitching my own AI agent.
 
 Today I speak Mandarin, English and Russian, I train at the gym, and I'm still writing down the people I meet. That habit is how Wave began.
 
