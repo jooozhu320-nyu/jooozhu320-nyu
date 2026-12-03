@@ -2,13 +2,11 @@
 
 # Hi, I'm Jo Zhu
 
-I'm a product builder based in New York, working where finance, people and AI meet.
+I'm a curious, high-agency builder from China, now in New York. I speak Mandarin, English and Russian, I love the stage, and I turn everyday moments into products.
 
-Currently building **Wave**, an app that helps people turn a first meeting into a lasting connection.
+I write down the people I meet, with a few key words from our conversation. That habit became **Wave**, an AI agent that helps people turn a first meeting into a lasting connection, and **Memora Lens**, smart glasses that help you pick up right where you left off.
 
-I started in finance, researching consumer companies and what makes people buy. After my master's at NYU, I worked across a global bank, a fast-paced real estate startup and a leading cross-border logistics group. At each one, my favorite part was the same: finding where people spend their time and building a better way. Today I'm a finance business partner at Zongteng Group, where I bring AI into how the finance team works.
-
-Outside work, I'm Events Lead for the NYU Alumni Club in New Jersey, bringing people from different backgrounds together. I have a habit of writing down the people I meet, along with a few key words from our conversation. Many of my products grew from that habit.
+I sharpen my speaking with Advanced Public Speakers, a Toastmasters club, and bring people together as Events Lead for the NYU Alumni Club in New Jersey. When our tech needed a moment mid-pitch at a hackathon, I stepped in and turned it into a live demo.
 
 ## Selected work
 
